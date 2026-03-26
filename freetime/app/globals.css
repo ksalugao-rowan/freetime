@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+    --primary-color: #FF7700;
+    --secondary-color: #FF7700;
+    --primary-back: white;
+    --secondary-back: #F5F5F5;
+    --nav-color: #D86500;
 }
 
 @theme inline {
@@ -23,4 +26,53 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+.card {
+    background: white;
+    padding: 40px 35px;
+    border-radius: 14px;
+    text-align: left;
+    box-shadow: 2px 4px 1px rgba(0, 0, 0, 0.1);
+}
+.button {
+    width: 100%;
+    padding: 12px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background: #333;
+}
+
+.button:active {
+    transform: scale(0.92);
+    animation: press 0.25s ease-out;
+}
+
+@keyframes press {
+    0%   { transform: scale(0.92); }
+    60%  { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.textfield label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+    font-weight: bold;
+}
+
+.textfield input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
 }
